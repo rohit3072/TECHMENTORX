@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UrbanKart | Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="uk-container">
+    <div class="auth-box">
+        <button class="back-btn" onclick="goBackToSignup()">← Back</button>
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Login to UrbanKart</p>
+
+        <form onsubmit="login(event)">
+            <input id="loginEmail" type="email" placeholder="Email" required>
+            <input id="loginPassword" type="password" placeholder="Password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p class="switch">
+            New user?
+            <a href="signup.html">Create Account</a>
+        </p>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
